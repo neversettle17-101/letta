@@ -110,6 +110,7 @@ class Tool(BaseTool):
 class ToolCreate(LettaBase):
     description: Optional[str] = Field(None, description="The description of the tool.")
     tags: Optional[List[str]] = Field(None, description="Metadata tags.")
+    name: Optional[str] = Field(None, description="The name of the function.")
     source_code: str = Field(..., description="The source code of the function.")
     source_type: str = Field("python", description="The source type of the function.")
     json_schema: Optional[Dict] = Field(
